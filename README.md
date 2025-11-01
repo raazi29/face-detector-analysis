@@ -90,16 +90,6 @@ Analysis generates:
 
 MIT License - see LICENSE file for details.
 
-## Citation
-
-```bibtex
-@software{face_detector_analysis,
-  title = {Face Detector Analysis Framework},
-  author = {Your Name},
-  year = {2024},
-  url = {https://github.com/yourusername/face-detector-analysis}
-}
-```
 
 ## Acknowledgments
 
