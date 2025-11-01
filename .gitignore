@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+
+
+
+
+# Improvements directory (separate feature, not part of challenge)
+src/improvements/
+
+# Large model files (should be downloaded, not committed)
+assets/models/*.caffemodel
+assets/models/*.onnx
+
+# Large video files (should be downloaded, not committed)
+assets/videos/*.mp4
+
+# Keep structure but ignore content
+!assets/models/.gitkeep
+!assets/videos/.gitkeep
